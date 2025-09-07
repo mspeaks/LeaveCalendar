@@ -1,0 +1,555 @@
+{
+  "2025-08-01": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-08-08": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-08-07": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-08-06": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-08-05": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-08-04": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-08-11": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-08-12": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-08-13": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-08-14": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-08-15": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-08-22": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-08-21": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-08-29": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-08-28": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-09-24": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Mark",
+        "approvedBy": "Matt",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      },
+      {
+        "name": "Gerry",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ],
+    "resolutionNote": "Mark will be on standby for the 9-2pm morning session",
+    "resolvedBy": "Mark",
+    "resolvedAt": "2025-09-03T08:17:46.542Z"
+  },
+  "2025-09-25": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Mark",
+        "approvedBy": "Matt",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-09-26": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Mark",
+        "approvedBy": "Matt",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-10-29": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Gerry",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-11-05": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Mark",
+        "approvedBy": "Matt",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-11-06": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Mark",
+        "approvedBy": "Matt",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-11-24": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Aish",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-11-25": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Aish",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-11-26": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Mark",
+        "approvedBy": "Matt",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      },
+      {
+        "name": "Aish",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-11-27": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Aish",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      },
+      {
+        "name": "Mark",
+        "approvedBy": "Matt",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-11-28": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Aish",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      },
+      {
+        "name": "Mark",
+        "approvedBy": "Matt",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-12-01": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Aish",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-12-02": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Aish",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-12-03": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Aish",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-12-22": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Gerry",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-12-23": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Gerry",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-12-24": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Gerry",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-12-26": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Gerry",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-12-25": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-12-29": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Gerry",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-12-30": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Gerry",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-12-31": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Gerry",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-10-09": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Priyal",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-10-16": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Priyal",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-10-07": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Priyal",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-10-14": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Priyal",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-10-21": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Priyal",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      },
+      {
+        "name": "Malliga",
+        "approvedBy": "???????",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-09-09": {
+    "blocked": false,
+    "blockReason": null,
+    "teachers": [
+      {
+        "name": "Rudolf",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "pm_only"
+      }
+    ]
+  },
+  "2025-09-04": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Aish",
+        "approvedBy": "?????",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-09-11": {
+    "blocked": false,
+    "blockReason": null,
+    "teachers": [
+      {
+        "name": "Malliga",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "pm_only"
+      }
+    ]
+  },
+  "2025-09-12": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Christine To",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-09-22": {
+    "blocked": false,
+    "blockReason": null,
+    "teachers": [
+      {
+        "name": "Malliga",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "pm_only"
+      }
+    ]
+  },
+  "2025-10-13": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Vaidehi",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-10-15": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Vaidehi",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-10-17": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Vaidehi",
+        "approvedBy": "Mark",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  },
+  "2025-12-16": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-12-17": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-12-18": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-12-19": {
+    "blocked": true,
+    "blockReason": "policy",
+    "teachers": []
+  },
+  "2025-09-05": {
+    "blocked": true,
+    "blockReason": "fully_booked",
+    "teachers": [
+      {
+        "name": "Necia",
+        "approvedBy": "Dion",
+        "reason": "Personal leave",
+        "leaveType": "full_day"
+      }
+    ]
+  }
+}

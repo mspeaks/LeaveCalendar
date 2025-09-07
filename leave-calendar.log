@@ -1,0 +1,5 @@
+
+> leave-calendar@1.0.0 start
+> node server.js
+
+Leave Calendar server running on http://104.194.152.203:5002
